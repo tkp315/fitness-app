@@ -35,7 +35,4 @@ public class User {
     @UpdateTimestamp
     private LocalDateTime upDateTime;
 
-    public User() {
-
-    }
 }
